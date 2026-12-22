@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Clifford – Professional Web Developer</title>
+  <meta name="description" content="Clifford is a web developer and designer building fast, modern, responsive websites that inspire action.">
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,30 +13,28 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+
+  <!-- ================= HERO ================= -->
   <section class="hero" id="home">
 
     <header class="nav">
       <a class="logo" href="#home">CLIFFORD<sup>®</sup></a>
       <nav class="links" aria-label="Main">
-        <a href="#work">Work</a>
+        <a href="#web-design">Web Design</a>
         <a href="#services">Services</a>
-        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <div class="actions">
-       <a class="login" id="loginLink" href="#login">Login</a>
-        <span class="user-box" id="userBox" hidden>
-          Hi, <b id="userName"></b>
-          <button class="linklike" id="logoutBtn" type="button">Logout</button>
-        </span>
         <a class="btn" href="#contact">Hire Me</a>
       </div>
     </header>
 
     <div class="hero-content">
       <h1>Bold Ideas That<br>Start With Vision.</h1>
-      <p>Web developer, designer and artist crafting websites, brands and artwork that inspire action.</p>
-      <a href="#work" class="btn btn-lg">View My Work
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p>Web developer and designer building fast, modern websites that turn visitors into customers.</p>
+      <a href="#web-design" class="btn btn-lg">Learn More
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v10M3 8l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
 
@@ -46,33 +45,162 @@
       <ul>
         <li>Web Development</li>
         <li>Web Design</li>
-        <li>Branding</li>
-        <li>Brand Identity</li>
-        <li>Ballpen Art</li>
-        <li>Traditional Art</li
+        <li>UI / UX</li>
+        <li>Responsive Websites</li>
+        <li>Performance</li>
+        <li>SEO Basics</li>
       </ul>
     </div>
 
   </section>
 
-  <!-- LOGIN POPUP -->
-  <dialog class="modal" id="loginDialog" aria-labelledby="loginTitle">
-    <form id="loginForm">
-      <button class="modal-close" type="button" aria-label="Close">×</button>
-      <h2 id="loginTitle">Welcome back</h2>
-      <p class="modal-sub">Log in to your account.</p>
+  <main>
 
-      <label>Email
-        <input type="email" name="email" required autocomplete="email" placeholder="you@email.com">
-      </label>
-      <label>Password
-        <input type="password" name="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters">
-      </label>
+    <!-- ================= WHAT IS WEB DESIGN ================= -->
+    <section class="section" id="web-design">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">01 — The Basics</span>
+          <h2>What is web design?</h2>
+        </div>
+        <div class="reveal">
+          <p class="lead">Web design is the process of planning and creating how a website looks, feels and works, so that visitors can understand it at a glance and take action without effort.</p>
+          <p>It goes far beyond making a page look nice. Good web design combines layout, color, typography, imagery and interaction into one clear experience. Every decision serves a purpose: guiding the eye, building trust and making the next step obvious.</p>
+          <ul class="checks">
+            <li><b>Layout &amp; structure.</b> Content organized so people find what they need quickly.</li>
+            <li><b>Color &amp; typography.</b> A visual style that reflects your brand and stays easy to read.</li>
+            <li><b>Usability.</b> Navigation and forms that feel natural on any device.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <button class="btn btn-lg btn-block" type="submit">Log in</button>
-     
-    </form>
-  </dialog>
+    <!-- ================= DESIGN VS DEVELOPMENT ================= -->
+    <section class="section section-tint" id="development">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Two Sides, One Website</span>
+          <h2>Web design vs. web development</h2>
+          <p class="lead">They are two parts of the same job. One decides how a website looks and feels; the other makes it actually work.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="card reveal">
+            <h3>Web Design</h3>
+            <p>The visual and experience layer: page layouts, color palettes, fonts, buttons and the overall user journey. Design answers the question, “What should visitors see, and what should they do next?”</p>
+          </article>
+          <article class="card reveal">
+            <h3>Web Development</h3>
+            <p>The technical layer: turning the design into a live website using HTML, CSS and JavaScript, making it fast, secure and compatible with every browser and screen size.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Services</span>
+          <h2>What I can build for you</h2>
+          <p class="lead">From a simple one-page site to a full business website, built with clean code and a clear purpose.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal"><span class="num">01</span><h3>Website Design</h3><p>Custom layouts tailored to your brand and your audience, never a copy-paste template.</p></article>
+          <article class="card reveal"><span class="num">02</span><h3>Website Development</h3><p>Hand-coded, lightweight websites that load quickly and are easy to maintain.</p></article>
+          <article class="card reveal"><span class="num">03</span><h3>Responsive Design</h3><p>Pages that adapt smoothly to phones, tablets, laptops and large desktop screens.</p></article>
+          <article class="card reveal"><span class="num">04</span><h3>UI / UX Design</h3><p>Interfaces built around how real people read, scroll, tap and decide.</p></article>
+          <article class="card reveal"><span class="num">05</span><h3>Speed &amp; Performance</h3><p>Optimized images and code so visitors never wait, and search engines notice.</p></article>
+          <article class="card reveal"><span class="num">06</span><h3>SEO Basics</h3><p>Clean structure, proper headings and meta tags that help your site get found on Google.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY IT MATTERS ================= -->
+    <section class="section section-dark" id="why">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">04 — Why It Matters</span>
+          <h2>Your website is your first impression.</h2>
+        </div>
+        <div class="reveal">
+          <p class="lead">Most people will see your website before they ever meet you, call you or visit your shop. In a few seconds they decide whether you look credible.</p>
+          <ul class="checks">
+            <li><b>Trust.</b> A clean, professional site shows that your business is serious and reliable.</li>
+            <li><b>Always open.</b> It answers questions and presents your work 24 hours a day.</li>
+            <li><b>Growth.</b> A clear call to action turns casual visitors into messages, bookings and sales.</li>
+            <li><b>Ownership.</b> Unlike social media, a website is a space you fully control.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section" id="process">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 — Process</span>
+          <h2>How a project works</h2>
+          <p class="lead">A simple, transparent workflow so you always know what is happening and what comes next.</p>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span class="step-n">1</span><h3>Discover</h3><p>We talk about your goals, your audience and what the website needs to achieve.</p></li>
+          <li class="reveal"><span class="step-n">2</span><h3>Design</h3><p>I plan the structure and create the visual direction for your review and feedback.</p></li>
+          <li class="reveal"><span class="step-n">3</span><h3>Build</h3><p>The approved design is developed into a fast, responsive, fully working website.</p></li>
+          <li class="reveal"><span class="step-n">4</span><h3>Launch</h3><p>We test everything, go live, and I stay available for improvements and support.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section-tint" id="faq">
+      <div class="wrap narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">06 — FAQ</span>
+          <h2>Common questions</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>What is a responsive website?</summary>
+            <p>A responsive website automatically adjusts its layout to fit any screen, whether a phone, tablet or desktop, so it always looks right and stays easy to use.</p>
+          </details>
+          <details>
+            <summary>How long does it take to build a website?</summary>
+            <p>It depends on the size and features of the project. After we discuss your goals, I will give you a clear timeline before any work begins.</p>
+          </details>
+          <details>
+            <summary>Do I need a website if I already have social media?</summary>
+            <p>Social media is great for reach, but a website gives you a professional home that you own and control, and it is where customers go to verify and trust a business.</p>
+          </details>
+          <details>
+            <summary>Will my website show up on Google?</summary>
+            <p>I build every site with clean code, proper headings and meta tags, which gives search engines what they need to understand your pages. Ranking also depends on content and competition over time.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-dark cta" id="contact">
+      <div class="wrap center reveal">
+        <span class="eyebrow">07 — Let’s Talk</span>
+        <h2>Ready to start your website?</h2>
+        <p class="lead">Tell me about your idea and let’s build something that works as hard as you do.</p>
+        <a class="btn btn-light btn-lg" href="mailto:artmac437@gmail.com">Email Me
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="logo" href="#home">CLIFFORD<sup>®</sup></a>
+      <p>© <span id="year">2026</span> Clifford. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
 
 </body>
 </html>
